@@ -1,0 +1,1 @@
+# Flowgenix-student-buddy.lovable.app
